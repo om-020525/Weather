@@ -1,0 +1,21 @@
+# Data files and weather data
+data/
+
+# Python scripts
+pyScripts/
+
+# Node modules (if any)
+node_modules/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
